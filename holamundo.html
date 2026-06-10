@@ -1,0 +1,57 @@
+<script>
+    //hola mundo desde Java Script
+    alert("Hola Mundo desde Java Script");
+    console.log("Hola mundo desde consola");
+    //variables podemos usar let, const,var (let, const)
+    let nombre1 = "Pedro";  //string
+    const edad =  24; //constante de tipo entero o numerico
+    let estudiante = false;   //boleano (true/false)
+    //tipos de datos
+    let color = "blue";
+    let precio = 99.99;
+    let ci = 55;
+    let disponible = true;
+    let algo;  //esta variable no esta deinifida
+    let vacio = null;
+    // operadores matematicos
+    let suma = 10 + 5;
+    let resta = 10 - 5;
+    let multiplicacion = 5 * 5;
+    let division = 5 / 5;
+    let modulo = 10 % 3;
+    //concatenacion ()
+    let nombre = "Pedro";
+    //let saludo = "Hola" + nombre;
+    alert("Hola: " + nombre);
+    //salidas y entradas
+    //salidas
+    alert("Hilam mundo");
+    console.log("Hola mundo desde consola");
+    //entradas
+    let usuario = prompt("Como te llamas?");
+    alert("hola: " + usuario);
+    //sentecnias de control if
+    let edad1 = 20;
+    if (edad1 >= 18){
+        console.log("Ud, es mayor de edad");
+    }else{
+        console.log("Ud. es menor de edad");
+    }
+    //repetiva for
+    for (let i = 1; i <= 5; i++){
+        console.log("Numero: " +i);
+    }
+    //while
+    let contador = 1;
+    while (contador <= 5){
+        console.log("Repticiones: " + contador);
+        contador++;
+    }
+    //funciones
+    function saludar(nombre){
+        return "Hola" + nombre;
+    }
+    let mensaje = saludar("Santos");
+    console.log(mensaje);
+
+</script>
